@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/Djebrix/solana-memecoin-sprint)](https://make.fun/bounty/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7)
-[![make.fun](https://make.fun/badge/Djebrix/solana-memecoin-sprint/entries)](https://make.fun/bounty/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7)
-[![make.fun](https://make.fun/badge/Djebrix/solana-memecoin-sprint/pnl)](https://make.fun/bounty/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7)
+[![make.fun](https://make.fun/badge/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7.svg)](https://make.fun/bounty/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7)
+[![rank](https://make.fun/badge/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7/Djebrix/solana-memecoin-sprint/rank.svg)](https://make.fun/bounty/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7)
+[![reward](https://make.fun/badge/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7/Djebrix/solana-memecoin-sprint/reward.svg)](https://make.fun/bounty/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7)
 
 # Burst-rider — $2 Sprint: 6-Hour Solana Memecoin Paper-Trading Bot
 
